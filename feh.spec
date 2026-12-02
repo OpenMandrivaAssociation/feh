@@ -1,10 +1,10 @@
 Summary:        Image viewer at heart, though it does other cool stuff
 Name:           feh
 Version:	3.10.3
-Release:	1
+Release:	2
 License:        MIT
 Group:          Graphics
-URL:            https://derf.homelinux.org/projects/feh/
+URL:            https://feh.finalrewind.org/
 Source0:	http://feh.finalrewind.org/%{name}-%{version}.tar.bz2
 Source1:        %{name}-icons.tar.bz2
 
